@@ -331,7 +331,7 @@ class StatusObserver {
 const statusObserver = new StatusObserver();
 
 const server = new Server(
-  { name: 'mcp-status-observer', version: '0.8.0' },
+  { name: 'mcp-status-observer', version: '0.8.1' },
   { capabilities: { tools: {} } }
 );
 

@@ -1,6 +1,6 @@
 {
   "name": "mcp-status-observer",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Model Context Protocol Server for monitoring Operational Status of major digital platforms in Claude Desktop",
   "main": "build/index.js",
   "type": "module",
